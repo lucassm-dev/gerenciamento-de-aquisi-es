@@ -1,0 +1,94 @@
+{
+ "fps": 30,
+ "total": 8591,
+ "scenes": [
+  {
+   "id": "s01_hook",
+   "from": 0,
+   "frames": 427,
+   "voFrom": 42,
+   "file": "vo/s01_hook.mp3",
+   "speechEnd": 11.720166
+  },
+  {
+   "id": "s02_contexto",
+   "from": 427,
+   "frames": 1151,
+   "voFrom": 445,
+   "file": "vo/s02_contexto.mp3",
+   "speechEnd": 36.639874
+  },
+  {
+   "id": "s03_problema",
+   "from": 1578,
+   "frames": 848,
+   "voFrom": 1596,
+   "file": "vo/s03_problema.mp3",
+   "speechEnd": 26.536708
+  },
+  {
+   "id": "s04_pmbok",
+   "from": 2426,
+   "frames": 578,
+   "voFrom": 2444,
+   "file": "vo/s04_pmbok.mp3",
+   "speechEnd": 17.534416
+  },
+  {
+   "id": "s05_planejar",
+   "from": 3004,
+   "frames": 1191,
+   "voFrom": 3022,
+   "file": "vo/s05_planejar.mp3",
+   "speechEnd": 37.981666
+  },
+  {
+   "id": "s06_conduzir",
+   "from": 4195,
+   "frames": 1117,
+   "voFrom": 4213,
+   "file": "vo/s06_conduzir.mp3",
+   "speechEnd": 35.527541
+  },
+  {
+   "id": "s07_controlar",
+   "from": 5312,
+   "frames": 1012,
+   "voFrom": 5330,
+   "file": "vo/s07_controlar.mp3",
+   "speechEnd": 32.029833
+  },
+  {
+   "id": "s08_desfecho",
+   "from": 6324,
+   "frames": 816,
+   "voFrom": 6342,
+   "file": "vo/s08_desfecho.mp3",
+   "speechEnd": 25.493125
+  },
+  {
+   "id": "s09_licao",
+   "from": 7140,
+   "frames": 697,
+   "voFrom": 7158,
+   "file": "vo/s09_licao.mp3",
+   "speechEnd": 21.513749
+  },
+  {
+   "id": "s10_fecho",
+   "from": 7837,
+   "frames": 544,
+   "voFrom": 7855,
+   "file": "vo/s10_fecho.mp3",
+   "speechEnd": 16.422041
+  },
+  {
+   "id": "s11_outro",
+   "from": 8381,
+   "frames": 210,
+   "voFrom": null,
+   "file": null,
+   "speechEnd": 0
+  }
+ ]
+}
